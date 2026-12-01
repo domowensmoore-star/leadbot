@@ -1,18 +1,18 @@
 # Round Two Leads
 
-_Updated 2026-11-27 by the lead bot. Leads are in [leads.csv](leads.csv)._
+_Updated 2026-12-01 by the lead bot. Leads are in [leads.csv](leads.csv)._
 
 ## At a glance
 
 | Leads found | No email signup | Average score | Clients won |
 |---:|---:|---:|---:|
-| 657 | 68% | 82 | 0 |
+| 670 | 69% | 82 | 0 |
 
 ## Pipeline
 
 | Stage | | Leads |
 |---|---|---:|
-| Found | ████████████████████ | 657 |
+| Found | ████████████████████ | 670 |
 | Contacted |  | 0 |
 | Replied |  | 0 |
 | Call booked |  | 0 |
@@ -24,33 +24,33 @@ _Updated 2026-11-27 by the lead bot. Leads are in [leads.csv](leads.csv)._
 
 | | | |
 |---|---|---:|
-| Pasadena, CA | ████████████████████ | 129 |
-| Santa Monica, CA | ████████████████████ | 128 |
-| Irvine, CA | ██████████████████ | 116 |
-| Long Beach, CA | █████████████████ | 109 |
-| Costa Mesa, CA | ███████████████ | 98 |
-| Huntington Beach, CA | ████████████ | 77 |
+| Pasadena, CA | ████████████████████ | 133 |
+| Santa Monica, CA | ████████████████████ | 132 |
+| Irvine, CA | ██████████████████ | 117 |
+| Long Beach, CA | ████████████████ | 109 |
+| Costa Mesa, CA | ███████████████ | 101 |
+| Huntington Beach, CA | ████████████ | 78 |
 
 ## Business types
 
 | | | |
 |---|---|---:|
-| florist | ████████████████████ | 96 |
-| yoga studio | ███████████████████ | 90 |
-| hair salon | ████████████████ | 76 |
-| gym | ███████████████ | 72 |
-| restaurant | ██████████████ | 65 |
-| boutique | ███████████ | 54 |
+| florist | ████████████████████ | 97 |
+| yoga studio | ███████████████████ | 91 |
+| hair salon | ████████████████ | 77 |
+| gym | ███████████████ | 74 |
+| restaurant | ██████████████ | 70 |
+| boutique | ███████████ | 55 |
+| nail salon | ███████████ | 52 |
 | coffee shop | ███████████ | 52 |
-| bakery | ███████████ | 51 |
 
 ## Booking tools found
 
 | | | |
 |---|---|---:|
-| None detected | ████████████████████ | 571 |
+| None detected | ████████████████████ | 583 |
 | Square Appointments | █ | 25 |
-| Mindbody | █ | 22 |
+| Mindbody | █ | 23 |
 | Vagaro | █ | 21 |
 | Acuity | █ | 6 |
 | WellnessLiving | █ | 5 |
