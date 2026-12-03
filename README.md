@@ -1,18 +1,18 @@
 # Round Two Leads
 
-_Updated 2026-12-02 by the lead bot. Leads are in [leads.csv](leads.csv)._
+_Updated 2026-12-03 by the lead bot. Leads are in [leads.csv](leads.csv)._
 
 ## At a glance
 
 | Leads found | No email signup | Average score | Clients won |
 |---:|---:|---:|---:|
-| 673 | 69% | 82 | 0 |
+| 691 | 69% | 82 | 0 |
 
 ## Pipeline
 
 | Stage | | Leads |
 |---|---|---:|
-| Found | ████████████████████ | 673 |
+| Found | ████████████████████ | 691 |
 | Contacted |  | 0 |
 | Replied |  | 0 |
 | Call booked |  | 0 |
@@ -24,32 +24,32 @@ _Updated 2026-12-02 by the lead bot. Leads are in [leads.csv](leads.csv)._
 
 | | | |
 |---|---|---:|
-| Santa Monica, CA | ████████████████████ | 133 |
-| Pasadena, CA | ████████████████████ | 133 |
-| Irvine, CA | ██████████████████ | 118 |
-| Long Beach, CA | ████████████████ | 109 |
-| Costa Mesa, CA | ███████████████ | 101 |
-| Huntington Beach, CA | ████████████ | 79 |
+| Santa Monica, CA | ████████████████████ | 138 |
+| Pasadena, CA | ███████████████████ | 134 |
+| Irvine, CA | █████████████████ | 119 |
+| Long Beach, CA | █████████████████ | 115 |
+| Costa Mesa, CA | ███████████████ | 104 |
+| Huntington Beach, CA | ████████████ | 81 |
 
 ## Business types
 
 | | | |
 |---|---|---:|
-| florist | ████████████████████ | 98 |
-| yoga studio | ███████████████████ | 91 |
-| hair salon | ████████████████ | 78 |
+| florist | ████████████████████ | 102 |
+| yoga studio | ██████████████████ | 92 |
+| hair salon | ████████████████ | 83 |
 | gym | ███████████████ | 75 |
-| restaurant | ██████████████ | 70 |
+| restaurant | ██████████████ | 72 |
+| nail salon | ███████████ | 57 |
 | boutique | ███████████ | 55 |
-| nail salon | ███████████ | 52 |
-| coffee shop | ███████████ | 52 |
+| coffee shop | ██████████ | 53 |
 
 ## Booking tools found
 
 | | | |
 |---|---|---:|
-| None detected | ████████████████████ | 585 |
-| Square Appointments | █ | 25 |
+| None detected | ████████████████████ | 601 |
+| Square Appointments | █ | 27 |
 | Mindbody | █ | 23 |
 | Vagaro | █ | 22 |
 | Acuity | █ | 6 |
