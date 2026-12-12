@@ -1,6 +1,6 @@
 # Round Two Leads
 
-_Updated 2026-12-11 by the lead bot. Leads are in [leads.csv](leads.csv)._
+_Updated 2026-12-12 by the lead bot. Leads are in [leads.csv](leads.csv)._
 
 ## At a glance
 
