@@ -6,13 +6,13 @@ _Updated 2026-12-16 by the lead bot. Leads are in [leads.csv](leads.csv)._
 
 | Leads found | No email signup | Average score | Clients won |
 |---:|---:|---:|---:|
-| 729 | 69% | 81 | 0 |
+| 731 | 69% | 81 | 0 |
 
 ## Pipeline
 
 | Stage | | Leads |
 |---|---|---:|
-| Found | ████████████████████ | 729 |
+| Found | ████████████████████ | 731 |
 | Contacted |  | 0 |
 | Replied |  | 0 |
 | Call booked |  | 0 |
@@ -25,30 +25,30 @@ _Updated 2026-12-16 by the lead bot. Leads are in [leads.csv](leads.csv)._
 | | | |
 |---|---|---:|
 | Santa Monica, CA | ████████████████████ | 146 |
-| Pasadena, CA | ████████████████████ | 143 |
+| Pasadena, CA | ████████████████████ | 144 |
 | Irvine, CA | █████████████████ | 125 |
 | Long Beach, CA | ████████████████ | 120 |
-| Costa Mesa, CA | ███████████████ | 111 |
+| Costa Mesa, CA | ███████████████ | 112 |
 | Huntington Beach, CA | ████████████ | 84 |
 
 ## Business types
 
 | | | |
 |---|---|---:|
-| florist | ████████████████████ | 106 |
+| florist | ████████████████████ | 107 |
 | yoga studio | ██████████████████ | 98 |
 | hair salon | ████████████████ | 86 |
 | gym | ███████████████ | 80 |
 | restaurant | ███████████████ | 78 |
 | nail salon | ███████████ | 60 |
-| bakery | ███████████ | 57 |
-| boutique | ███████████ | 56 |
+| bakery | ███████████ | 58 |
+| boutique | ██████████ | 56 |
 
 ## Booking tools found
 
 | | | |
 |---|---|---:|
-| None detected | ████████████████████ | 635 |
+| None detected | ████████████████████ | 637 |
 | Square Appointments | █ | 29 |
 | Mindbody | █ | 24 |
 | Vagaro | █ | 23 |
