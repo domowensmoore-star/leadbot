@@ -1,18 +1,18 @@
 # Round Two Leads
 
-_Updated 2026-12-21 by the lead bot. Leads are in [leads.csv](leads.csv)._
+_Updated 2026-12-22 by the lead bot. Leads are in [leads.csv](leads.csv)._
 
 ## At a glance
 
 | Leads found | No email signup | Average score | Clients won |
 |---:|---:|---:|---:|
-| 739 | 69% | 82 | 0 |
+| 740 | 69% | 81 | 0 |
 
 ## Pipeline
 
 | Stage | | Leads |
 |---|---|---:|
-| Found | ████████████████████ | 739 |
+| Found | ████████████████████ | 740 |
 | Contacted |  | 0 |
 | Replied |  | 0 |
 | Call booked |  | 0 |
@@ -25,7 +25,7 @@ _Updated 2026-12-21 by the lead bot. Leads are in [leads.csv](leads.csv)._
 | | | |
 |---|---|---:|
 | Santa Monica, CA | ████████████████████ | 149 |
-| Pasadena, CA | ███████████████████ | 145 |
+| Pasadena, CA | ████████████████████ | 146 |
 | Irvine, CA | █████████████████ | 127 |
 | Long Beach, CA | ████████████████ | 120 |
 | Costa Mesa, CA | ███████████████ | 112 |
@@ -42,13 +42,13 @@ _Updated 2026-12-21 by the lead bot. Leads are in [leads.csv](leads.csv)._
 | restaurant | ███████████████ | 80 |
 | nail salon | ███████████ | 60 |
 | bakery | ███████████ | 60 |
-| boutique | ███████████ | 57 |
+| boutique | ███████████ | 58 |
 
 ## Booking tools found
 
 | | | |
 |---|---|---:|
-| None detected | ████████████████████ | 644 |
+| None detected | ████████████████████ | 645 |
 | Square Appointments | █ | 29 |
 | Mindbody | █ | 25 |
 | Vagaro | █ | 23 |
