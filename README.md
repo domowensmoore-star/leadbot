@@ -1,18 +1,18 @@
 # Round Two Leads
 
-_Updated 2026-12-29 by the lead bot. Leads are in [leads.csv](leads.csv)._
+_Updated 2026-12-30 by the lead bot. Leads are in [leads.csv](leads.csv)._
 
 ## At a glance
 
 | Leads found | No email signup | Average score | Clients won |
 |---:|---:|---:|---:|
-| 752 | 69% | 81 | 0 |
+| 755 | 69% | 81 | 0 |
 
 ## Pipeline
 
 | Stage | | Leads |
 |---|---|---:|
-| Found | ████████████████████ | 752 |
+| Found | ████████████████████ | 755 |
 | Contacted |  | 0 |
 | Replied |  | 0 |
 | Call booked |  | 0 |
@@ -24,9 +24,9 @@ _Updated 2026-12-29 by the lead bot. Leads are in [leads.csv](leads.csv)._
 
 | | | |
 |---|---|---:|
-| Santa Monica, CA | ████████████████████ | 152 |
+| Santa Monica, CA | ████████████████████ | 153 |
 | Pasadena, CA | ███████████████████ | 147 |
-| Irvine, CA | █████████████████ | 129 |
+| Irvine, CA | █████████████████ | 131 |
 | Long Beach, CA | ████████████████ | 123 |
 | Costa Mesa, CA | ███████████████ | 114 |
 | Huntington Beach, CA | ███████████ | 87 |
@@ -37,9 +37,9 @@ _Updated 2026-12-29 by the lead bot. Leads are in [leads.csv](leads.csv)._
 |---|---|---:|
 | florist | ████████████████████ | 111 |
 | yoga studio | ██████████████████ | 100 |
-| hair salon | ████████████████ | 88 |
-| restaurant | ███████████████ | 81 |
-| gym | ██████████████ | 80 |
+| hair salon | ████████████████ | 89 |
+| restaurant | ███████████████ | 82 |
+| gym | ███████████████ | 81 |
 | nail salon | ███████████ | 60 |
 | bakery | ███████████ | 60 |
 | coffee shop | ███████████ | 59 |
@@ -48,7 +48,7 @@ _Updated 2026-12-29 by the lead bot. Leads are in [leads.csv](leads.csv)._
 
 | | | |
 |---|---|---:|
-| None detected | ████████████████████ | 655 |
+| None detected | ████████████████████ | 658 |
 | Square Appointments | █ | 30 |
 | Mindbody | █ | 25 |
 | Vagaro | █ | 23 |
